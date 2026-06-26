@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo List App</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+<body>
+
+<div class="container">
+
+    <h1 style="font-family:'Times New Roman', Times, serif">📝 Todo List</h1>
+
+    <div class="input-area">
+
+        <input
+        type="text"
+        id="taskInput"
+        placeholder="Enter your task first idiot">
+
+        <button id="addBtn">
+            Add
+        </button>
+
+    </div>
+
+    <ul id="taskList"></ul>
+
+    <div class="stats">
+
+        <p>Total : <span id="total">0</span></p>
+
+        <p>Completed : <span id="completed">0</span></p>
+
+        <p>Pending : <span id="pending">0</span></p>
+
+    </div>
+
+    <button id="clearBtn">
+        Clear Completed
+    </button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

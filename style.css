@@ -1,0 +1,213 @@
+*{
+    margin:0px;
+    padding:5px;
+    box-sizing:border-box;
+    font-family:  'Arial Narrow Bold', sans-serif;
+}
+
+body{
+
+    background:linear-gradient(#ff6320,#2fef0d);
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    min-height:100vh;
+
+}
+
+.container{
+
+    width:720px;
+    height:600px;
+
+    background:white;
+
+    padding:25px;
+
+    border-radius:15px;
+
+    box-shadow:0 15px 30px rgba(0,0,0,.3);
+
+}
+
+h1{
+
+    text-align:center;
+
+    margin-bottom:20px;
+
+}
+
+.input-area{
+
+    display:flex;
+
+    gap: 10px;
+
+}
+
+input{
+
+    flex:1;
+
+    padding:12px;
+
+    border:2px solid #ccc;
+
+    border-radius:8px;
+
+    font-size:16px;
+
+}
+
+input:focus{
+
+    outline:none;
+
+    border-color:#667eea;
+
+}
+
+button{
+
+    cursor:pointer;
+
+}
+
+#addBtn{
+
+    padding:12px 20px;
+
+    background:#667eea;
+
+    color:white;
+
+    border:none;
+
+    border-radius:8px;
+
+    font-weight:bold;
+
+}
+
+#addBtn:hover{
+
+    background:#0721c7;
+
+}
+
+ul{
+
+    list-style:none;
+
+    margin-top:25px;
+
+}
+
+li{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    background:#f4f4f4;
+
+    margin-bottom:12px;
+
+    padding:12px;
+
+    border-radius:10px;
+
+}
+
+.left{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+}
+
+.task{
+
+    font-size:17px;
+
+}
+
+.completed{
+
+    text-decoration:line-through;
+
+    color:gray;
+
+}
+
+.delete{
+
+    color:rgb(26, 26, 181);
+
+    font-size:20px;
+
+    cursor:pointer;
+
+}
+
+.delete:hover{
+
+    transform:scale(1.2);
+
+}
+
+.stats{
+
+    margin-top:20px;
+
+    line-height:30px;
+
+    font-weight:bold;
+
+}
+
+#clearBtn{
+
+    width:100%;
+
+    padding:12px;
+
+    margin-top:20px;
+
+    border:none;
+
+    border-radius:8px;
+
+    background:#1f0498;
+
+    color:white;
+
+    font-size:16px;
+
+}
+
+#clearBtn:hover{
+
+    background:#052859;
+
+}
+
+@media(max-width:500px){
+
+.container{
+
+    width:95%;
+
+}
+
+}
